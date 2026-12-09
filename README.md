@@ -467,7 +467,7 @@ Check them out and take advantage of amazing free resources!
 
 | Provider | Description | Link | Expiration |
 | --- | --- | --- | --- |
-| Google | Fundamentals of Digital Marketing free course & certificate by Google. | [Link](https://learndigital.withgoogle.com/digitalgarage/course/digital-marketing) | Unlimited |
+| Google | Free Fundamentals of Digital Marketing course. Successful completion earns a Skillshop badge. | [Course](https://skillshop.exceedlms.com/student/collection/1830706-fundamentals-of-digital-marketing) | Not listed |
 | Microsoft | Microsoft Advertising certification and training. | [Link](https://about.ads.microsoft.com/en-us/resources/training/get-certified) | Unlimited |
 | SMstudy | 4 free marketing-related fundamental certifications by SMstudy. | [Link](https://www.smstudy.com/freeresources/earn-4-free-certifications) | Unlimited |
 | DMAC | Free Facebook & Instagram Marketing course and certification by DMAC (Digital Marketing Academy of Canada). | [Link](https://www.yourdmac.com/free-online-social-media-marketing-course) | Limited Time |
@@ -476,6 +476,8 @@ Check them out and take advantage of amazing free resources!
 | SEMrush | Free Online Digital Marketing Courses and Exams. | [Link](https://www.semrush.com/academy/) | Unlimited |
 | Meta | Meta Certified Digital Marketing Associate | [Link](http://www.facebook.com/business/learn/certification/exams/100-101-exam) | Unlimited |
 | Microsoft | Microsoft Advertising Certified Professional. | [Link](https://learninglab.about.ads.microsoft.com/training/training-certification/) | Unlimited |
+
+**Optional practice:** Draft a one-page campaign brief and plan how to measure it. [Digital Scholar’s public exercise](https://digitalscholar.in/beginner-digital-marketing-learning-resources/) is available without an account.
 
 <p align="center"><a href="#table-of-contents">(back to top)</a></p>
 
